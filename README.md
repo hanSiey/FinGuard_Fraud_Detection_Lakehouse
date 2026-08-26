@@ -7,21 +7,13 @@
 
 # 🏗 Architecture
 
-> Replace the path below with your architecture image.
-
-```markdown
 ![Architecture](docs/design/lakehouse-pipeline-architecture.png)
-```
 
 ---
 
 # 🔄 End-to-End Pipeline
 
-> Add the following pipeline image.
-
-```markdown
 ![Pipeline Flow](docs/design/pipleline-data-flow.png)
-```
 
 ---
 
